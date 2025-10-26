@@ -1,0 +1,147 @@
+/* General Reset & Body Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f9; /* Softer background color */
+  color: #34495e; /* Darker, softer text color */
+}
+
+/* Header & Footer */
+header, footer {
+  background-color: #272375; /* Professional dark blue */
+  color: #ffffff;
+  padding: 20px 10px;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+footer {
+  margin-top: 40px;
+  padding: 15px;
+}
+
+/* Navigation */
+nav a {
+  margin: 0 15px;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #080809; /* Accent color on hover */
+  text-decoration: none;
+}
+
+/* Sections & Headings */
+section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #2c3e50; /* Consistent with header */
+}
+
+/* Profile Image */
+.profile-img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 4px solid #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Table Styling */
+table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  width: 80%;
+  max-width: 500px;
+  background-color: #e9dede;
+}
+
+table, th, td {
+  border: 6px solid #090d0f; /* Lighter grey border */
+}
+
+th, td {
+  padding: 12px;
+}
+
+/* Project Cards & Forms */
+.project-card, form {
+  border: 1px solid #e18686;
+  border-radius: 10px;
+  background-color: #ffffff;
+  margin: 15px auto;
+  padding: 20px;
+  width: 80%;
+  max-width: 500px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Subtle shadow for depth */
+}
+
+.project-card h3 {
+  margin-bottom: 5px;
+  color: #0b0c0c; /* Accent color */
+}
+
+/* Form Specifics */
+form {
+  text-align: left;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #bdc3c7;
+  border-radius: 5px;
+}
+
+button, .top-button {
+  background-color: #050505; /* Accent color */
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+button:hover, .top-button:hover {
+  background-color: #e66cbd; /* Darker shade on hover */
+}
+
+.top-button {
+  margin-top: 30px;
+}
+
+
+/* Accessibility Skip Link */
+.skip-link {
+  position: absolute;
+  top: -45px;
+  left: 0;
+  background: #a3051308;
+  color: #fff;
+  padding: 8px;
+  z-index: 100;
+  transition: top 0.3s;
+}
+
+.skip-link:focus {
+  top: 0;
+}
